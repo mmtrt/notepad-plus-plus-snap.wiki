@@ -2,7 +2,7 @@
 
 `snap install notepad-plus-plus`
 
-## After Install Run These
+## After Install Run Below Command
 
 `snap connect notepad-plus-plus:process-control`
 
