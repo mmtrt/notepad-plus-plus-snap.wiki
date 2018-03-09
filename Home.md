@@ -6,11 +6,11 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 **Stable Edge**
 
-`snap install notepad-plus-plus --edge`
+`sudo snap install notepad-plus-plus --edge`
 
 **Mandatory Plug**
 
-`snap connect notepad-plus-plus:process-control`
+`sudo snap connect notepad-plus-plus:process-control`
 
 **Optional Plugs**
 
