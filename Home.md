@@ -2,12 +2,23 @@
 
 ## Install
 
-`snap install notepad-plus-plus`
+_Note: After installing this snap it is mandatory to connect plugs without connecting these snap will not work_
 
-***After installing this snap it is mandatory to run below command without connecting it snap will not work***
+**Stable Edge**
+
+`snap install notepad-plus-plus --edge`
+
+**Mandatory Plug**
 
 `snap connect notepad-plus-plus:process-control`
 
+**Optional Plugs**
+
+`sudo snap connect notepad-plus-plus:hardware-observe`
+
+`sudo snap connect notepad-plus-plus:removable-media`
+
+`sudo snap connect notepad-plus-plus:cups-control`
 
 ## Fixes
 
