@@ -4,9 +4,9 @@
 
 _Note: After installing this snap it is mandatory to connect plugs without connecting these snap will not work_
 
-**Stable Edge**
+**Stable**
 
-`sudo snap install notepad-plus-plus --edge`
+`sudo snap install notepad-plus-plus`
 
 **Mandatory Plug**
 
