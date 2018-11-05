@@ -6,19 +6,11 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 **Stable**
 
-`sudo snap install notepad-plus-plus`
-
-**Mandatory Plug**
-
-`sudo snap connect notepad-plus-plus:process-control`
+`snap install notepad-plus-plus`
 
 **Optional Plugs**
 
-`sudo snap connect notepad-plus-plus:hardware-observe`
-
 `sudo snap connect notepad-plus-plus:removable-media`
-
-`sudo snap connect notepad-plus-plus:cups-control`
 
 ## Fixes
 
