@@ -14,21 +14,7 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 ## Fixes
 
-**KDE Plasma has issues for wine apps pinned on taskmanager.**
-
-1. Edit file with your fav editor with root access.
- `/etc/xdg/taskmanagerrulesrc`
-
-1. Change
- `ManualOnly=Wine`
-
-1. To
- `#ManualOnly=Wine`
-
-1. Save
- logout then login
-
-**KDE Plasma default font rendering on wine not so good.**
+**font rendering.**
 
 1. Open plasma settings
 
@@ -45,3 +31,13 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 1. Apply then run the snap app
 
 ## Issues
+
+**Foreign characters e.g. chinese not displayed correctly**
+
+1. Download font of your choice from these links.
+
+1. code2000 (http://www.alanwood.net/downloads/) or the gnu unicodefont (http://unifoundry.com/unifont/index.html)
+
+1. Paste font here `$HOME/snap/notepad-plus-plus/common/.wine/drive_c/windows/fonts`
+
+1. Set it in npp setting.
