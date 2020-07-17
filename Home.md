@@ -14,7 +14,7 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 ## Fixes
 
-**font rendering.**
+**font rendering in kde.**
 
 1. Open plasma settings
 
@@ -40,4 +40,6 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 1. Paste font here `$HOME/snap/notepad-plus-plus/common/.wine/drive_c/windows/fonts`
 
-1. Set it in npp setting.
+1. Set font in npp setting.
+
+1. Rerun npp.
